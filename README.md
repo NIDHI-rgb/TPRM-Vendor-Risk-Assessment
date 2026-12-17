@@ -38,10 +38,10 @@ R02 remains High (15) because encryption does not prevent valid-account misuse; 
 
 Major findings: privileged MFA and access review gaps; missing contractual incident notification deadline; insufficient disaster recovery testing evidence; and retention, deletion and supplier assurance gaps.
 
-## Repository structure
+## Repository Structure
 
-- [Vendor risk assessment workbook](Assessment/Vendor_Risk_Assessment_Revised.xlsx) — seven worksheets with scoring formulas, evidence, controls, risks and remediation.
-- [Final assessment report](Reports/Vendor_Assessment_Report_Revised.pdf) — executive summary, methodology, results, remediation and recommendation.
+- [Vendor Risk Assessment Workbook](Assessment/Vendor_Risk_Assessment.xlsx)
+- [Vendor Assessment Report](Reports/Vendor_Assessment_Report.pdf)
 
 ## Tools
 Microsoft Excel and Word. No code, cloud infrastructure, dashboard, KRI or continuous monitoring is required.
